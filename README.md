@@ -101,20 +101,20 @@ The hook is two files with no dependencies. Put them in a folder n8n can read,
 for example the n8n home volume:
 
 ```bash
-npm install --prefix /tmp/n8n-authentik-session \
-  https://github.com/Truth-Forge/n8n-authentik-session/releases/download/v0.1.1/n8n-authentik-session-0.1.1.tgz
-mkdir -p ~/.n8n/hooks
-cp /tmp/n8n-authentik-session/node_modules/n8n-authentik-session/authentik-session*.js ~/.n8n/hooks/
-```
-
-Install from the release tarball, not `github:` — npm 12 refuses git sources by default
-(`allow-git = "none"`). Without npm:
-
-```bash
 mkdir -p ~/.n8n/hooks && cd ~/.n8n/hooks
 for f in authentik-session.js authentik-session-core.js; do
-  curl -fsSLO "https://raw.githubusercontent.com/Truth-Forge/n8n-authentik-session/v0.1.1/$f"
+  curl -fsSLO "https://raw.githubusercontent.com/Truth-Forge/n8n-authentik-session/v0.1.2/$f"
 done
+```
+
+With npm, download the release tarball and install it as a local file (npm 12 refuses
+`github:` and remote-URL sources by default: `allow-git` and `allow-remote` are `"none"`):
+
+```bash
+mkdir -p /tmp/n8n-authentik-session && cd /tmp/n8n-authentik-session
+curl -fsSLO https://github.com/Truth-Forge/n8n-authentik-session/releases/download/v0.1.2/n8n-authentik-session-0.1.2.tgz
+npm install ./n8n-authentik-session-0.1.2.tgz
+cp node_modules/n8n-authentik-session/authentik-session*.js ~/.n8n/hooks/
 ```
 
 In the official Docker image, `~/.n8n` is `/home/node/.n8n`.

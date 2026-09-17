@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2 — 2026-09-17
+
+Documentation only; the hook is unchanged from 0.1.0.
+
+- Install by downloading the two files, or by downloading the release tarball and installing it
+  as a local file. npm 12 also refuses remote tarball URLs by default (`allow-remote = "none"`),
+  so the 0.1.1 command failed on current npm. Both commands were run against this release.
+
 ## 0.1.1 — 2026-09-17
 
 Documentation only; the hook is unchanged from 0.1.0.
