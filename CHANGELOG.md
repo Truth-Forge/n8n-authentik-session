@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2026-09-17
+
+Documentation only; the hook is unchanged from 0.1.0.
+
+- Install from the release tarball (or two `curl` downloads). npm 12 refuses `github:` sources by
+  default (`allow-git = "none"`), so the 0.1.0 install command failed on current npm.
+
 ## 0.1.0 — 2026-09-17
 
 First release.

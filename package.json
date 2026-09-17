@@ -1,6 +1,6 @@
 {
   "name": "n8n-authentik-session",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n backend hook that signs allow-listed users into n8n from their Authentik forward-auth session, verified with the Authentik outpost instead of trusting headers.",
   "main": "authentik-session.js",
   "types": "types/index.d.ts",

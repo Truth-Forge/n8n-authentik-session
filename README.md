@@ -102,9 +102,19 @@ for example the n8n home volume:
 
 ```bash
 npm install --prefix /tmp/n8n-authentik-session \
-  github:Truth-Forge/n8n-authentik-session#v0.1.0
+  https://github.com/Truth-Forge/n8n-authentik-session/releases/download/v0.1.1/n8n-authentik-session-0.1.1.tgz
 mkdir -p ~/.n8n/hooks
 cp /tmp/n8n-authentik-session/node_modules/n8n-authentik-session/authentik-session*.js ~/.n8n/hooks/
+```
+
+Install from the release tarball, not `github:` — npm 12 refuses git sources by default
+(`allow-git = "none"`). Without npm:
+
+```bash
+mkdir -p ~/.n8n/hooks && cd ~/.n8n/hooks
+for f in authentik-session.js authentik-session-core.js; do
+  curl -fsSLO "https://raw.githubusercontent.com/Truth-Forge/n8n-authentik-session/v0.1.1/$f"
+done
 ```
 
 In the official Docker image, `~/.n8n` is `/home/node/.n8n`.
