@@ -1,0 +1,40 @@
+{
+  "name": "n8n-authentik-session",
+  "version": "0.1.0",
+  "description": "n8n backend hook that signs allow-listed users into n8n from their Authentik forward-auth session, verified with the Authentik outpost instead of trusting headers.",
+  "main": "authentik-session.js",
+  "types": "types/index.d.ts",
+  "files": [
+    "authentik-session.js",
+    "authentik-session-core.js",
+    "types/index.d.ts",
+    "examples/",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test test/authentik-session.test.js",
+    "bench": "node bench/verify-latency.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "n8n",
+    "authentik",
+    "sso",
+    "forward-auth",
+    "external-hooks",
+    "nginx",
+    "self-hosted"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Truth-Forge/n8n-authentik-session.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Truth-Forge/n8n-authentik-session/issues"
+  },
+  "homepage": "https://github.com/Truth-Forge/n8n-authentik-session#readme"
+}
